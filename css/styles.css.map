@@ -1,0 +1,1 @@
+{"version":3,"sources":["../scss/styles.scss"],"names":[],"mappings":"AAAA;AACA;EACE","file":"styles.css","sourceRoot":"","sourcesContent":["/** @type {import('stylelint').Config} */\nexport default {\n  extends: 'stylelint-config-twbs-bootstrap',\n}"]}

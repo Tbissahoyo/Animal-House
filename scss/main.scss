@@ -1,0 +1,10 @@
+//In this file we can override bootstrap variables and mixins to customize the look and feel of our website.
+
+
+//Navigation bar customization
+$nav-pills-border-radius: 20rem;
+
+
+
+//import all of bootstraps scss files
+@import "../node_modules/bootstrap/scss/bootstrap";
