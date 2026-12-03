@@ -15,37 +15,25 @@
 
 
 .paw-overlay {
-  position: absolute;
-  top: 0px;
-  bottom: 0px;
-  left: 7px;
+  display: block;
   width: 60px;
-  border-radius: 9999px;
-  border: 1px solid rgba(255,255,255,.55);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.7);
-  z-index: 0;
-  transition: transform .45s cubic-bezier(.34,1.56,.5,1);
+  height: 100%;
+  object-fit: contain;
+
 }
 
 .navigation-overlay {
   position: absolute;
-  top: -2px;
+  top: 0px;
   bottom: 0px;
-  left: 10px;
+  left: 7px;
   width: 86px;
   border-radius: 9999px;
-  background: rgba(255,255,255,0);
-  z-index: 0;
+  display: flex;
+  justify-content: center;
+  background: rgba(114, 78, 78, 0);
+  z-index: 2;
   transition: transform .45s cubic-bezier(.34,1.56,.5,1);
-}
-
-.navigation-radio {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
 }
 
 .navigation-tab {
@@ -64,29 +52,39 @@
   transition: color .25s;
 }
 
-.navigation-bar:has(#profile-button:checked) .navigation-overlay {
-  transform: translateX(86px);
+.navigation-tab img {
+  width: 35px;
+  height: 37px;
+  display: block;
 }
 
-.navigation-bar:has(#files-button:checked) .navigation-overlay {
-  transform: translateX(172px);
-}
-
-
-#home-button:checked~label[for="home-button"],
-#profile-button:checked~label[for="profile-button"],
-#files-button:checked~label[for="files-button"]{
+.navigation-tab[aria-current="page"] {
   color: #fff;
 }
 
-.navigation-radio:focus-visible+.navigation-tab {
-  outline: 2px solid #fff;
-  outline-offset: 2px;
+
+.navigation-bar:has(a:nth-of-type(2)[aria-current="page"]) .navigation-overlay {
+  transform: translateX(86px);
+}
+
+.navigation-bar:has(a:nth-of-type(3)[aria-current="page"]) .navigation-overlay {
+  transform: translateX(172px);
+}
+
+.navigation-bar:has(a:nth-of-type(4)[aria-current="page"]) .navigation-overlay {
+  transform: translateX(258px);
+}
+
+@view-transition {
+  navigation: auto;
+}
+
+.navigation-overlay {
+  view-transition-name: nav-pill;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .navigation-overlay {
-    animation: none;
     transition: none;
   }
 }
