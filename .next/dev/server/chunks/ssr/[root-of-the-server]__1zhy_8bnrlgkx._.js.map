@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/trin/COCS/Animal-House/app/create/page.tsx"],"sourcesContent":["export default function Create() {\n  return (\n    <main>\n      <h1>Create</h1>\n    </main>\n  );\n}"],"names":["Create"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;kBACC,cAAA,8OAAC;sBAAG;;;;;;;;;;;AAGV"}}]
+}

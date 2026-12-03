@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/trin/COCS/Animal-House/app/page.tsx"],"sourcesContent":["export default function Home() {\n    return (\n        <div className=\"bg-red\">Home</div>\n    )\n}"],"names":["Home","className"],"mappings":";;;;;;AAAe,SAASA;IACpB,qBACI,8OAAC;QAAIC,WAAU;kBAAS;;;;;;AAEhC"}}]
+}

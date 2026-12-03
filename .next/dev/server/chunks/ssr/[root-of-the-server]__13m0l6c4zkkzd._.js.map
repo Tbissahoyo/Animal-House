@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/trin/COCS/Animal-House/app/page.js"],"sourcesContent":["// app/page.js\nexport default function Home() {\n    return <h1>Home</h1>;\n}"],"names":["Home"],"mappings":"AAAA,cAAc;;;;;;;AACC,SAASA;IACpB,qBAAO,8OAAC;kBAAG;;;;;;AACf"}}]
+}

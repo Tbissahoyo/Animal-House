@@ -4,18 +4,31 @@
   "description": "",
   "main": "Navigationbar.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "css-compile": "sass --load-path=node_modules --style expanded --source-map --embed-sources scss:css",
+    "css-prefix": "postcss --config postcss.config.js --replace \"css/*.css\" \"!css/*.min.css\"",
+    "watch": "nodemon --watch scss/ --ext scss --exec \"npm run build\"",
+    "serve": "sirv --port 8080 --dev .",
+    "lint": "stylelint \"scss/**/*.scss\"",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "@floating-ui/dom": "^1.8.0",
+    "@tailwindcss/vite": "^4.3.5",
     "bootstrap": "^5.3.9",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
     "vanilla-calendar-pro": "^3.4.0"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "autoprefixer": "^10.6.2",
     "nodemon": "^3.1.11",
     "npm-run-all": "^4.1.5",
@@ -24,15 +37,7 @@
     "sass": "^1.99.0",
     "sirv-cli": "^3.0.1",
     "stylelint": "^9.10.1",
-    "stylelint-config-twbs-bootstrap": "^0.5.0"
-  },
-  "scripts": {
-    "css-compile": "sass --load-path=node_modules --style expanded --source-map --embed-sources scss:css",
-    "css-prefix": "postcss --config postcss.config.js --replace \"css/*.css\" \"!css/*.min.css\"",
-    "build": "npm-run-all --sequential css-compile css-prefix",
-    "watch": "nodemon --watch scss/ --ext scss --exec \"npm run build\"",
-    "serve": "sirv --port 8080 --dev .",
-    "start": "npm-run-all build --parallel watch serve",
-    "lint": "stylelint \"scss/**/*.scss\""
+    "stylelint-config-twbs-bootstrap": "^0.5.0",
+    "typescript": "^7.0.2"
   }
 }
