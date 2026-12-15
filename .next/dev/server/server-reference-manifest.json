@@ -1,5 +1,16 @@
 {
-  "node": {},
+  "node": {
+    "00467f9eb37c80e5a8dff0da11c2ffa3073d4bb295": {
+      "workers": {
+        "app/auth/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/auth/login/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/auth/login/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/app/auth/login/page.tsx",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    }
+  },
   "edge": {},
-  "encryptionKey": "+iyk85OttPNdntqck2fxlqmr9Fc9tCrnmYlUlgug6E4="
+  "encryptionKey": "aemHWC3XHpFb6Da6TLhMnVwWksnUfico6p9qg9MIhyo="
 }

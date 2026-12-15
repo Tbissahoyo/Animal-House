@@ -1,10 +1,4 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-
-
-
+@import "tailwindcss";
 
 /* Main Navigation Bar Styles -------------------------------------------------*/
 .navigation-bar {
@@ -91,4 +85,4 @@
   .navigation-overlay {
     transition: none;
   }
-}
+} 

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/trinity/Downloads/Animal-House/src/auth.ts"],"sourcesContent":["import NextAuth from \"next-auth\"\nimport Google from \"next-auth/providers/google\"\n \nexport const { handlers, signIn, signOut, auth } = NextAuth({\n  providers: [Google],\n})"],"names":["handlers","signIn","signOut","auth","providers"],"mappings":";;;;;;;;;;AAAA;AACA;AAAA;;;AAEO,MAAM,EAAEA,QAAQ,EAAEC,MAAM,EAAEC,OAAO,EAAEC,IAAI,EAAE,GAAG,IAAA,gKAAQ,EAAC;IAC1DC,WAAW;QAAC,gKAAM;KAAC;AACrB"}},
+    {"offset": {"line": 35, "column": 0}, "map": {"version":3,"sources":["file:///home/trinity/Downloads/Animal-House/src/proxy.ts"],"sourcesContent":["export { auth as proxy } from \"@/auth\""],"names":[],"mappings":";AAAA"}}]
+}

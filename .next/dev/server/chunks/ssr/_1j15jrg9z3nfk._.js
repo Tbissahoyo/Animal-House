@@ -24,7 +24,7 @@ __turbopack_context__.n(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$a
 }),"[project]/src/app/layout.tsx [app-rsc] (ecmascript)",((__turbopack_context__) => {
 
 
-// app/layout.tsx
+//app/layout.tsx
 __turbopack_context__.s([
     "default",
     ()=>RootLayout

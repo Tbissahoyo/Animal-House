@@ -1,5 +1,5 @@
 {
-  "name": "paw-days",
+  "name": "animal-house",
   "version": "1.0.0",
   "description": "",
   "main": "Navigationbar.js",
@@ -18,15 +18,16 @@
   "license": "ISC",
   "dependencies": {
     "@floating-ui/dom": "^1.8.0",
-    "@tailwindcss/vite": "^4.3.5",
     "bootstrap": "^5.3.9",
     "next": "^16.5.0",
+    "next-auth": "^5.0.0-beta.32",
+    "npx": "^10.2.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tailwindcss": "^4.3.5",
     "vanilla-calendar-pro": "^3.4.0"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "autoprefixer": "^10.6.2",
@@ -38,6 +39,7 @@
     "sirv-cli": "^3.0.1",
     "stylelint": "^9.10.1",
     "stylelint-config-twbs-bootstrap": "^0.5.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   }
 }

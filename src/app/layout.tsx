@@ -1,6 +1,5 @@
-// app/layout.tsx
+//src/app/layout.tsx
 import "./globals.css";
-import MainNav from "./components/MainNavigation";
 
 export default function RootLayout({
   children,
@@ -11,7 +10,6 @@ export default function RootLayout({
     <html lang="en">
       <body>
         {children}
-        <MainNav/>
       </body>
     </html>
   );
