@@ -27,7 +27,7 @@ export default function MainNavigation() {
                     className="navigation-tab"
                     aria-current={pathname === tab.href ? "page" : undefined}
                 >
-                    <Image src={tab.icon}  width={40} height={40} alt={tab.label}/>
+                    <Image src={tab.icon} width={40} height={40} alt={tab.label} />
                 </Link>
             ))}
         </nav>

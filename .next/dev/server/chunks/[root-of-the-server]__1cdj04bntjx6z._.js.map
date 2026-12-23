@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/trinity/Downloads/Animal-House/src/app/api/auth/[...nextauth]/route.ts"],"sourcesContent":["import { handlers } from \"@/auth\" // Referring to the auth.ts we just created\nexport const { GET, POST } = handlers"],"names":["GET","POST"],"mappings":";;;;;;AAAA,+LAAkC,2CAA2C;;AACtE,MAAM,EAAEA,GAAG,EAAEC,IAAI,EAAE,GAAG,yHAAQ"}},
-    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///home/trinity/Downloads/Animal-House/src/auth.ts"],"sourcesContent":["import NextAuth from \"next-auth\"\nimport Google from \"next-auth/providers/google\"\n \nexport const { handlers, signIn, signOut, auth } = NextAuth({\n  providers: [Google],\n})"],"names":["handlers","signIn","signOut","auth","providers"],"mappings":";;;;;;;;;;AAAA;AACA;AAAA;;;AAEO,MAAM,EAAEA,QAAQ,EAAEC,MAAM,EAAEC,OAAO,EAAEC,IAAI,EAAE,GAAG,IAAA,kKAAQ,EAAC;IAC1DC,WAAW;QAAC,kKAAM;KAAC;AACrB"}}]
-}
